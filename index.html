@@ -70,7 +70,7 @@
         <div class="pic speed" aria-hidden="true"><i></i><i></i><i></i></div>
         <h3>Speed up slow applications</h3>
         <p>I load test first, find the real cause, fix it, then measure again.</p>
-        <p class="proof">I write load tests with k6 and tune PostgreSQL queries and indexes.</p>
+        <p class="proof">I write load tests with k6 and JMeter, and tune PostgreSQL queries and indexes.</p>
       </article>
       <article class="card">
         <div class="pic perms" aria-hidden="true"><span>View leads<i></i></span><span>Edit invoices<i></i></span><span>Export reports<i></i></span></div>
@@ -95,39 +95,43 @@
 
     <div class="systems">
       <article>
-        <header><h3>CRM platform</h3><p class="status done">Merged</p></header>
+        <h3>CRM platform</h3>
         <ul>
           <li>Built permissions that can be set for each person, with server-side checks and an audit log</li>
           <li>Added server-side pagination and grouped SQL queries for lists and reports</li>
           <li>Developed PDF, Excel and CSV report exports</li>
           <li>Added rich-text comments with mentions and notifications</li>
         </ul>
+        <div class="tested"><h4>How I tested it</h4><p>Load tests with Apache JMeter on lists, reports and the dashboard, using sample data. Jest tests for permissions, reports and paging.</p></div>
         <p class="stack">NestJS, Next.js, TypeScript, Prisma, PostgreSQL</p>
       </article>
       <article>
-        <header><h3>Internal messaging</h3><p class="status">Partly merged, more in review</p></header>
+        <h3>Internal messaging</h3>
         <ul>
           <li>Tuned the chat list and unread counts with targeted database indexes</li>
           <li>Built infinite scrolling for user, announcement and console lists</li>
           <li>Added a period filter to the owner dashboard</li>
         </ul>
+        <div class="tested"><h4>How I tested it</h4><p>Load tests on a large sample database, with many users active at once. Unit tests for chat lists, search and paging.</p></div>
         <p class="stack">NestJS, Next.js, Redis, Socket.IO, PostgreSQL</p>
       </article>
       <article>
-        <header><h3>HR management system</h3><p class="status">In review</p></header>
+        <h3>HR management system</h3>
         <ul>
-          <li>Load tested the system with k6 ahead of a company-wide rollout</li>
+          <li>Helped prepare the system for a company-wide rollout</li>
           <li>Worked on payroll, leave, sign-in and access control</li>
-          <li>Updated a large suite of Playwright browser tests</li>
+          <li>Added shared paging to lists across the app</li>
         </ul>
+        <div class="tested"><h4>How I tested it</h4><p>Load, spike and endurance tests with k6, plus recovery drills. Checks of approval flows and role-based access, with JUnit and Playwright tests.</p></div>
         <p class="stack">Java 17, Spring Boot, React, Flyway, Playwright, k6</p>
       </article>
       <article>
-        <header><h3>Lead platform and AI call tools</h3><p class="status">Paging merged, dashboard in review</p></header>
+        <h3>Lead platform and AI call tools</h3>
         <ul>
           <li>Added paging and database indexes, compatible with the released mobile apps</li>
           <li>Built a call-quality dashboard with daily, weekly and monthly PDF reports</li>
         </ul>
+        <div class="tested"><h4>How I tested it</h4><p>Load tests on the lead platform with sample data. JUnit tests for paging, and pytest tests for the call-quality dashboard.</p></div>
         <p class="stack">Spring Boot, React, Python</p>
       </article>
     </div>
@@ -234,7 +238,7 @@
         <dt>Backend</dt><dd class="chips"><span>Node.js</span><span>NestJS</span><span>Express.js</span><span>Spring Boot</span><span>Django</span><span>Prisma</span></dd>
         <dt>Frontend</dt><dd class="chips"><span>React</span><span>Next.js</span><span>Vite</span><span>Tailwind CSS</span></dd>
         <dt>Databases</dt><dd class="chips"><span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span><span>Firebase</span></dd>
-        <dt>Testing and tools</dt><dd class="chips"><span>Playwright</span><span>k6</span><span>Docker</span><span>Git</span><span>GitHub Actions</span><span>Postman</span></dd>
+        <dt>Testing and tools</dt><dd class="chips"><span>Playwright</span><span>k6</span><span>Apache JMeter</span><span>Jest</span><span>JUnit</span><span>pytest</span><span>Docker</span><span>Git</span><span>GitHub Actions</span><span>Postman</span></dd>
       </dl>
     </div>
     <div>
