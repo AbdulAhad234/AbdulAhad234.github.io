@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Abdul Ahad, software engineer</title>
+<meta name="claude:search" content="Personal portfolio of software engineer Abdul Ahad. Describes internship work on CRM, HR and messaging systems, an AR furniture app with a demo video, a livestock share manager with screenshots and a cost calculator to try, and a farm website. Soft rounded panels, scroll-driven animation and a dark blue-grey look with mint and apricot accents.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f1c24">
+<meta name="description" content="Full-stack software engineer in Lahore. I build web systems with TypeScript, Java and PostgreSQL, and make slow ones fast.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2317323d'/%3E%3Cpath d='M6 9v14M26 9v14M6 16h20' stroke='%237fd6c2' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Gabarito:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <nav aria-label="Main" id="nav">
+    <a class="name" href="#top">Abdul Ahad</a>
+    <a href="#offer">What I offer</a>
+    <a href="#results">Work</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <i class="mark" aria-hidden="true"></i>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="hero panel" id="top">
+  <div class="blob b1" aria-hidden="true"></div>
+  <div class="blob b2" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <h1>I build web systems, and I make slow ones fast.</h1>
+      <p class="lead">I'm Abdul Ahad, a full-stack software engineer in Lahore. I work with TypeScript, Java and PostgreSQL, from the database up to the screen people use.</p>
+      <p class="lead">I'm finishing an internship at Elite Techlogix on 19 January 2027 and looking for my next software engineering role.</p>
+      <div class="actions">
+        <a class="btn solid" href="#contact">Contact me</a>
+        <a class="btn" href="#projects">See my projects</a>
+        <a class="btn" data-resume href="Abdul-Ahad-Resume.pdf">Open my resume (PDF)</a>
+      </div>
+    </div>
+
+    <figure class="drawing">
+      <div class="phone">
+        <video id="loop" src="media/renovar-loop.mp4" poster="media/renovar-poster.webp" width="384" height="848" muted loop playsinline preload="metadata" aria-label="RenovAR app placing a leather sofa in a real room using augmented reality"></video>
+      </div>
+      <div class="dim dim-w" aria-hidden="true"><span>Real room, virtual sofa</span></div>
+      <div class="dim dim-h" aria-hidden="true"><span>Live camera view</span></div>
+      <figcaption>RenovAR, my final year project <button id="loopBtn" type="button">Pause</button></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="offer">
+  <div class="wrap">
+    <h2>What I can do for your team</h2>
+    <div class="offers">
+      <article class="card">
+        <div class="pic flow" aria-hidden="true"><b>Database</b><b>API</b><b>Screen</b><i></i></div>
+        <h3>Build features end to end</h3>
+        <p>Database schema, API, screens and tests, delivered as reviewable pull requests.</p>
+        <p class="proof">I've worked this way on CRM, HR, messaging and lead management systems.</p>
+      </article>
+      <article class="card">
+        <div class="pic speed" aria-hidden="true"><i></i><i></i><i></i></div>
+        <h3>Speed up slow applications</h3>
+        <p>I load test first, find the real cause, fix it, then measure again.</p>
+        <p class="proof">I write load tests with k6 and tune PostgreSQL queries and indexes.</p>
+      </article>
+      <article class="card">
+        <div class="pic perms" aria-hidden="true"><span>View leads<i></i></span><span>Edit invoices<i></i></span><span>Export reports<i></i></span></div>
+        <h3>Set up roles and permissions</h3>
+        <p>Clear rules for who can see and do what, enforced on the server and logged.</p>
+        <p class="proof">I built per-person permissions with an audit log for a CRM.</p>
+      </article>
+      <article class="card">
+        <div class="pic sheet" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <h3>Replace spreadsheets with software</h3>
+        <p>I turn the rules people keep in a workbook into a tool with reports they can share.</p>
+        <p class="proof">Qurbani Hisa Manager does this for a family farm. You can try its cost rules below.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="panel tint" id="results">
+  <div class="wrap">
+    <h2>Work at Elite Techlogix</h2>
+    <p class="intro">Software Engineering Intern, October 2026 to January 2027. These are internal systems, so I can't show screens, but here is what I worked on.</p>
+
+    <div class="systems">
+      <article>
+        <header><h3>CRM platform</h3><p class="status done">Merged</p></header>
+        <ul>
+          <li>Built permissions that can be set for each person, with server-side checks and an audit log</li>
+          <li>Added server-side pagination and grouped SQL queries for lists and reports</li>
+          <li>Developed PDF, Excel and CSV report exports</li>
+          <li>Added rich-text comments with mentions and notifications</li>
+        </ul>
+        <p class="stack">NestJS, Next.js, TypeScript, Prisma, PostgreSQL</p>
+      </article>
+      <article>
+        <header><h3>Internal messaging</h3><p class="status">Partly merged, more in review</p></header>
+        <ul>
+          <li>Tuned the chat list and unread counts with targeted database indexes</li>
+          <li>Built infinite scrolling for user, announcement and console lists</li>
+          <li>Added a period filter to the owner dashboard</li>
+        </ul>
+        <p class="stack">NestJS, Next.js, Redis, Socket.IO, PostgreSQL</p>
+      </article>
+      <article>
+        <header><h3>HR management system</h3><p class="status">In review</p></header>
+        <ul>
+          <li>Load tested the system with k6 ahead of a company-wide rollout</li>
+          <li>Worked on payroll, leave, sign-in and access control</li>
+          <li>Updated a large suite of Playwright browser tests</li>
+        </ul>
+        <p class="stack">Java 17, Spring Boot, React, Flyway, Playwright, k6</p>
+      </article>
+      <article>
+        <header><h3>Lead platform and AI call tools</h3><p class="status">Paging merged, dashboard in review</p></header>
+        <ul>
+          <li>Added paging and database indexes, compatible with the released mobile apps</li>
+          <li>Built a call-quality dashboard with daily, weekly and monthly PDF reports</li>
+        </ul>
+        <p class="stack">Spring Boot, React, Python</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Personal projects</h2>
+
+    <article class="project">
+      <div class="project-head">
+        <h3>RenovAR</h3>
+        <p>An app that lets you place furniture and flooring in your own room before you buy.</p>
+      </div>
+      <p class="about">This was my final year project at COMSATS, built by a team of two. I developed the backend and the vendor dashboard behind the app.</p>
+      <div class="story">
+        <div class="story-phone"><div class="phone" id="storyPhone">
+          <img class="on" src="media/renovar-home.webp" width="480" height="1043" loading="lazy" alt="RenovAR home screen with featured furniture">
+          <img src="media/renovar-product.webp" width="480" height="1043" loading="lazy" alt="RenovAR product page for a leather armchair with an Add to Cart button">
+          <img src="media/renovar-chair.webp" width="480" height="1043" loading="lazy" alt="An armchair placed in a room, outlined in green with its width shown in centimetres">
+          <img src="media/renovar-floor.webp" width="480" height="1043" loading="lazy" alt="A woven tile texture applied to a real floor through the camera">
+        </div></div>
+        <ol class="steps">
+          <li class="on">
+            <div class="phone small"><img src="media/renovar-home.webp" width="480" height="1043" loading="lazy" alt="RenovAR home screen with featured furniture"></div>
+            <div><h4>Browse furniture</h4><p>The marketplace API I built lists the products and filters them by brand.</p></div>
+          </li>
+          <li>
+            <div class="phone small"><img src="media/renovar-product.webp" width="480" height="1043" loading="lazy" alt="RenovAR product page for a leather armchair with an Add to Cart button"></div>
+            <div><h4>Open a product</h4><p>Details, prices and photos come from PostgreSQL and AWS S3 through the same API.</p></div>
+          </li>
+          <li>
+            <div class="phone small"><img src="media/renovar-chair.webp" width="480" height="1043" loading="lazy" alt="An armchair placed in a room, outlined in green with its width shown in centimetres"></div>
+            <div><h4>Place it in your room</h4><p>One endpoint sends the phone the 3D model data it needs. The app then shows the chair with its real width.</p></div>
+          </li>
+          <li>
+            <div class="phone small"><img src="media/renovar-floor.webp" width="480" height="1043" loading="lazy" alt="A woven tile texture applied to a real floor through the camera"></div>
+            <div><h4>Try a new floor</h4><p>Vendors upload models and textures through the dashboard I developed, and an admin approves them.</p></div>
+          </li>
+        </ol>
+      </div>
+      <div class="after-story">
+        <p class="stack">Node.js, Express.js, PostgreSQL, Firebase, AWS S3. The app itself uses Unity and AR Foundation.</p>
+        <div class="actions">
+          <button class="btn solid" id="openDemo" type="button">Watch the full demo (2:18, no sound)</button>
+          <a class="btn" href="https://github.com/AbdulAhad234/RenovAR-FYP">View RenovAR on GitHub</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-head">
+        <h3>Qurbani Hisa Manager</h3>
+        <p>Tracks animals, shared ownership, costs and payments for each Eid ul-Adha season at Qaswa Livestock Farms.</p>
+      </div>
+      <figure class="viewer scene">
+        <div class="screen"><img id="shot" src="media/hisa-dashboard.webp" width="1500" height="938" loading="lazy" alt="Dashboard screen of Qurbani Hisa Manager"></div>
+        <div class="tabs" id="tabs" role="group" aria-label="Choose a screen"></div>
+        <figcaption><span id="shotText"></span> Names and amounts are sample data.</figcaption>
+      </figure>
+      <div class="split">
+        <div>
+          <p>Several families share one bull, animals arrive on different days, and everyone wants to know what they owe. The farm used to work this out in a spreadsheet.</p>
+          <p>I wrote the calculation as a separate, unit-tested module, then built the API, the screens, and Excel and PDF statements around it.</p>
+          <p class="stack">Node.js, Express.js, React, PostgreSQL, Docker, Tailwind CSS</p>
+          <p class="note">The code is private. I'm happy to walk through it in an interview.</p>
+        </div>
+        <form class="calc" id="calc">
+          <h4>Try the cost rules</h4>
+          <p>A cost is split by shares, and only between animals already on the farm that day.</p>
+          <label for="amount">Fodder bill (Rs)</label>
+          <input id="amount" type="number" inputmode="numeric" min="0" max="10000000" step="500" value="16000">
+          <label for="day">Date of the bill: <output id="dayOut" for="day">15 May</output></label>
+          <input id="day" type="range" min="10" max="20" value="15">
+          <div id="calcOut"></div>
+        </form>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-head">
+        <h3>Qaswa Livestock Farms website</h3>
+        <p>A public website for a family-run goat farm in Lahore. It's built and being prepared for launch.</p>
+      </div>
+      <div class="farm scene">
+        <img src="media/farm-home.webp" width="1500" height="938" loading="lazy" alt="Farm website home page with goats at a feeder and the headline Scientific goat farming and purebred genetics in Lahore">
+        <img class="farm-m" src="media/farm-mobile.webp" width="600" height="1298" loading="lazy" alt="The same home page on a phone">
+      </div>
+      <div class="split">
+        <p>Visitors can browse breeds and animals, see how the farm feeds and vaccinates its herd, and send an inquiry through WhatsApp. All text sits in one language file and the layout is prepared for right-to-left text, so Urdu can be added without rebuilding pages.</p>
+        <p class="stack">Next.js, TypeScript, Tailwind CSS, next-intl</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="panel tint" id="background">
+  <div class="wrap back">
+    <div>
+      <h2>Skills</h2>
+      <dl>
+        <dt>Languages</dt><dd class="chips"><span>TypeScript</span><span>JavaScript</span><span>Python</span><span>Java</span><span>SQL</span></dd>
+        <dt>Backend</dt><dd class="chips"><span>Node.js</span><span>NestJS</span><span>Express.js</span><span>Spring Boot</span><span>Django</span><span>Prisma</span></dd>
+        <dt>Frontend</dt><dd class="chips"><span>React</span><span>Next.js</span><span>Vite</span><span>Tailwind CSS</span></dd>
+        <dt>Databases</dt><dd class="chips"><span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span><span>Firebase</span></dd>
+        <dt>Testing and tools</dt><dd class="chips"><span>Playwright</span><span>k6</span><span>Docker</span><span>Git</span><span>GitHub Actions</span><span>Postman</span></dd>
+      </dl>
+    </div>
+    <div>
+      <h2>Background</h2>
+      <dl>
+        <dt>Oct 2026 to Jan 2027</dt><dd>Software Engineering Intern, Elite Techlogix</dd>
+        <dt>Jun to Aug 2025</dt><dd>Software Engineering Intern, CubicSolution.inc. Developed and tested Python modules for client projects.</dd>
+        <dt>2022 to 2026</dt><dd>Bachelor's degree in Software Engineering, COMSATS University Islamabad, Lahore Campus</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="contact scene" id="contact">
+  <div class="wrap">
+    <h2>Have a role or a project in mind?</h2>
+    <p class="lead">Email me a few lines about it.</p>
+    <p class="mail"><a href="mailto:itsahad001@gmail.com">itsahad001@gmail.com</a></p>
+    <div class="actions">
+      <button class="btn solid" id="copy" type="button">Copy email address</button>
+      <a class="btn" href="https://www.linkedin.com/in/abdul-ahad-b04013314/">LinkedIn</a>
+      <a class="btn" href="https://github.com/AbdulAhad234">GitHub</a>
+      <a class="btn" data-resume href="Abdul-Ahad-Resume.pdf">Open my resume (PDF)</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">Abdul Ahad, Lahore, Pakistan</div></footer>
+<dialog id="demo" aria-label="RenovAR demo video">
+  <button class="btn solid" id="closeDemo" type="button">Close</button>
+  <video controls playsinline preload="none" poster="media/renovar-home.webp" width="384" height="848" src="media/renovar-demo.mp4"></video>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
