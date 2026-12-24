@@ -173,6 +173,8 @@ dd { margin: 0 0 18px; }
 .contact { margin-top: 12px; padding-block: clamp(88px, 11vw, 150px); background: var(--hero); color: var(--on-hero); clip-path: inset(0 calc((1 - var(--e)) * 14%) 0 calc((1 - var(--e)) * 14%) round clamp(36px, 6vw, 80px) clamp(36px, 6vw, 80px) 0 0); }
 .mail { font: 800 clamp(26px, 5.6vw, 70px)/1.1 var(--display); margin-top: 24px; max-width: none; }
 .mail a { color: var(--on-hero); text-decoration-thickness: 3px; text-underline-offset: 8px; }
+.call { font: 700 clamp(20px, 2.6vw, 32px)/1.2 var(--display); margin-top: 18px; }
+.call a { color: var(--on-hero); text-decoration-thickness: 2px; text-underline-offset: 6px; }
 footer { background: var(--hero); color: var(--on-hero); padding-block: 0 36px; font-size: 15.5px; }
 
 /* ---- Demo dialog ---- */
